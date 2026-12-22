@@ -14,7 +14,7 @@
   "dependencies": {
     "express": "^5.3.0"
   },
-  "devDependencies": {
+  "Dependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
     "typescript": "^7.1.2"
