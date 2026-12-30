@@ -1,0 +1,32 @@
+[
+  {
+    "itemCode": "MG1039",
+    "name": "Radhaballavi with aloo dum (2 pc)",
+    "group": "Savoury",
+    "station": "TODO_CONFIRM_STATION",
+    "outletPrices": { "SALTLAKE": 73, "BEHALA": 70 },
+    "timeSlots": [],
+    "choices": [],
+    "portions": []
+  },
+  {
+    "itemCode": "MG1034",
+    "name": "Mishti Doi 500 g bhar",
+    "group": "Doi",
+    "station": "TODO_CONFIRM_STATION",
+    "outletPrices": { "GARIAHAT": 150, "SALTLAKE": 157, "BEHALA": 150, "HATIBAGAN": 150 },
+    "timeSlots": [],
+    "choices": [],
+    "portions": []
+  },
+  {
+    "itemCode": "MG1005",
+    "name": "Rajbhog",
+    "group": "Chhana",
+    "station": "TODO_CONFIRM_STATION",
+    "outletPrices": { "GARIAHAT": 440, "SALTLAKE": 462, "BEHALA": 440, "HATIBAGAN": 440 },
+    "timeSlots": [],
+    "choices": [],
+    "portions": []
+  }
+]

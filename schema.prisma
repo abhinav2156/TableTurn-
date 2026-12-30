@@ -1,0 +1,10 @@
+model MenuItem {
+  id           String   @id @default(uuid())
+  itemCode     String   @unique
+  name         String
+  group        String
+  station      String
+  outletPrices Json
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
